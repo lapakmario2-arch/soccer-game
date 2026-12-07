@@ -1,8 +1,21 @@
 # Sunset Strikers
 
-A complete, original 5-a-side soccer game that plays offline in a desktop
-browser from static files — no network requests, no libraries, no copied art,
-teams or sounds. Built for the make.fun bounty "Make the best soccer game".
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/lapakmario2-arch/soccer-game/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/lapakmario2-arch/soccer-game/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+
+Sunset Strikers — a complete, original 5-a-side street soccer game that plays offline in a desktop browser from static files — no network requests, no libraries, no copied art, teams or sounds. Built for the make.fun bounty "Make the best soccer game".
+
+## Run it
+
+```sh
+node serve.ts
+# open http://localhost:8080
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=gjebbyvc&utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600) · AI agents build software for cash rewards</sub>
 
 ## The game
 
